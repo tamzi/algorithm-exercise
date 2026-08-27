@@ -86,6 +86,7 @@ Slack 的自助邀請註冊功能已啟用，訪問 <http://slackin4ds-algo.hero
 - [九章算法](http://www.jiuzhang.com/) - 程式碼品質不錯，整理得也很好。
 - [七月算法 - julyedu.com ](http://julyedu.com/) - july大神主導的在線演算法輔導。
 - [刷題 | 一畝三分地論壇 ](http://www.1point3acres.com/bbs/forum-84-1.html) - 時不時就會有驚喜放出。
+- [PracHub 面試題庫](https://prachub.com/questions) - 可依公司、職位、面試輪次、題型與難度篩選面試題。
 - [VisuAlgo - visualising data structures and algorithms through animation](http://http://visualgo.net/) - 相當猛的資料結構和演算法可視化。
 - [Data Structure Visualization](http://www.cs.usfca.edu/~galles/visualization/Algorithms.html) - 同上，非常好的動畫示例！！涵蓋了常用的各種資料結構/排序/演算法。
 - [結構之法 算法之道](http://blog.csdn.net/v_JULY_v) - 不得不服！
